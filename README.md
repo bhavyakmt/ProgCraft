@@ -1,5 +1,6 @@
 # ProgCraft
 A text game inspired by Minecraft
+
 IMPORTANT:-
 in ProgCraft.py, change your file locations at line numbers 5 and 12.
 

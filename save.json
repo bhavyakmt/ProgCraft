@@ -1,0 +1,23 @@
+{
+    "money": 0,
+    "xp": 0,
+    "pickaxe": "Wood",
+    "axe": "Wood",
+    "pickaxe_durability": 12,
+    "axe_durability": 12,
+    "inventory": {
+        "Oak Log": 0,
+        "Birch Log": 0,
+        "Stone": 0,
+        "Coal": 0,
+        "Copper Ore": 0,
+        "Iron Ore": 0,
+        "Gold Ore": 0,
+        "Redstone": 0,
+        "Lapis": 0,
+        "Emerald": 0,
+        "Diamond": 0,
+        "Ancient Debris": 0,
+        "Netherite Ingot": 0
+    }
+}
